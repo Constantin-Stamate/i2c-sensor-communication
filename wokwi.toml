@@ -1,0 +1,9 @@
+[wokwi]
+version = 1
+firmware = ".pio/build/esp32_master/firmware.bin"
+elf = ".pio/build/esp32_master/firmware.elf"
+
+# [wokwi]
+# version = 1
+# firmware = ".pio/build/esp32_slave/firmware.bin"
+# elf = ".pio/build/esp32_slave/firmware.elf"
